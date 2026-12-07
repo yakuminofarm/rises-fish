@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eden": {
+      "type": "http",
+      "url": "https://www.eden-chat.com/api/mcp"
+    }
+  }
+}
